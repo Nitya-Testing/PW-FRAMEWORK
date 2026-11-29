@@ -38,7 +38,6 @@ export default defineConfig({
     : [
       ['list'], ['reporting-labs', reportingLabs],
       ["blob", { outputDir: "blob-report" }],
-      ["list"],
       ["html", { outputFolder: "reports/html-report", open: "never" }],
       ["allure-playwright", { outputFolder: "allure-results", suiteTitle: true, environmentInfo: {
           Environment: process.env.RUN_ENV || 'QA',

@@ -1261,5 +1261,268 @@
     1963
    ]
   }
+ },
+ {
+  "time": 1795845040370,
+  "duration": 6254.375,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::input value test": [
+    "p",
+    4582
+   ]
+  }
+ },
+ {
+  "time": 1795846338116,
+  "duration": 6175.964,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::print all links text an href": [
+    "p",
+    4441
+   ]
+  }
+ },
+ {
+  "time": 1795847371984,
+  "duration": 5818.6089999999995,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    4128
+   ]
+  }
+ },
+ {
+  "time": 1795847444660,
+  "duration": 2672.168,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    1289
+   ]
+  }
+ },
+ {
+  "time": 1795847565280,
+  "duration": 18.964999999999975,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 3,
+  "total": 3,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::input value test": [
+    "s",
+    0
+   ],
+   "chromium::src/tests/inputValue.spec.ts::print all links text an href": [
+    "s",
+    0
+   ],
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "s",
+    0
+   ]
+  }
+ },
+ {
+  "time": 1795847602756,
+  "duration": 2903.116,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    1386
+   ]
+  }
+ },
+ {
+  "time": 1795847657171,
+  "duration": 2585.926,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    1139
+   ]
+  }
+ },
+ {
+  "time": 1795848313355,
+  "duration": 12043.140000000001,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    10478
+   ]
+  }
+ },
+ {
+  "time": 1795848368904,
+  "duration": 9041.03,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    7549
+   ]
+  }
+ },
+ {
+  "time": 1795848418168,
+  "duration": 10537.185,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    8216
+   ]
+  }
+ },
+ {
+  "time": 1795848652117,
+  "duration": 4260.660999999999,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    2173
+   ]
+  }
+ },
+ {
+  "time": 1795848694517,
+  "duration": 10004.037,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    7991
+   ]
+  }
+ },
+ {
+  "time": 1795848821452,
+  "duration": 10645.033,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    8347
+   ]
+  }
+ },
+ {
+  "time": 1795960663397,
+  "duration": 5401.561,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/practice.spec.ts::Multi Select Dropdown": [
+    "f",
+    3222
+   ]
+  }
+ },
+ {
+  "time": 1795960730958,
+  "duration": 8153769.063,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/practice.spec.ts::Multi Select Dropdown": [
+    "p",
+    8155714
+   ]
+  }
+ },
+ {
+  "time": 1795968897400,
+  "duration": 7401.263,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/practice.spec.ts::Fill Form": [
+    "p",
+    5185
+   ]
+  }
+ },
+ {
+  "time": 1795968931102,
+  "duration": 58926.17,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/practice.spec.ts::Fill Form": [
+    "p",
+    80155
+   ]
+  }
  }
 ]
