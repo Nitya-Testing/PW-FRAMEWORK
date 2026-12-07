@@ -1,58 +1,5 @@
 [
  {
-  "time": 1796473822556,
-  "duration": 9599.813,
-  "passed": 3,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 3,
-  "tests": {
-   "chromium::src/tests/mousekeyboard.spec.ts::Drag & Drop Test": [
-    "p",
-    5937
-   ],
-   "chromium::src/tests/mousekeyboard.spec.ts::Keyboard Press Test": [
-    "p",
-    2636
-   ],
-   "chromium::src/tests/mousekeyboard.spec.ts::Test Keyboard Tab Sequence": [
-    "p",
-    2560
-   ]
-  }
- },
- {
-  "time": 1796479370470,
-  "duration": 3832.878,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
-    "f",
-    1422
-   ]
-  }
- },
- {
-  "time": 1796479490950,
-  "duration": 25700.646999999997,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
-    "p",
-    24764
-   ]
-  }
- },
- {
   "time": 1796479532913,
   "duration": 9561.678,
   "passed": 1,
@@ -454,6 +401,311 @@
    "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
     "p",
     48172
+   ]
+  }
+ },
+ {
+  "time": 1796619644890,
+  "duration": 101677.202,
+  "passed": 59,
+  "failed": 3,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 63,
+  "tests": {
+   "chromium::src/tests/actions.spec.ts::Right Click Test": [
+    "p",
+    11721
+   ],
+   "chromium::src/tests/actions.spec.ts::Level 4 click Test": [
+    "f",
+    31997
+   ],
+   "chromium::src/tests/api/amadus.oauth2.spec.ts::Test Generate Access Token": [
+    "p",
+    787
+   ],
+   "chromium::src/tests/api/opencart.api.schema.spec.ts::GET user schema validation": [
+    "p",
+    1676
+   ],
+   "chromium::src/tests/api/opencart.api.schema.spec.ts::GET users schema validation": [
+    "p",
+    1216
+   ],
+   "chromium::src/tests/api/users.api.sep.spec.ts::Running User APIs › @smoke Verify GET call": [
+    "p",
+    1249
+   ],
+   "chromium::src/tests/api/users.api.sep.spec.ts::Running User APIs › @smoke Verify POST call": [
+    "p",
+    1196
+   ],
+   "chromium::src/tests/api/users.api.sep.spec.ts::Running User APIs › @smoke Verify PUT call": [
+    "p",
+    1331
+   ],
+   "chromium::src/tests/api/users.api.sep.spec.ts::Running User APIs › @smoke Verify DELETE call": [
+    "p",
+    791
+   ],
+   "chromium::src/tests/filedownload.spec.ts::file download test": [
+    "f",
+    31064
+   ],
+   "chromium::src/tests/fileupload.spec.ts::File Upload where type file is there Test": [
+    "p",
+    16219
+   ],
+   "chromium::src/tests/fileupload.spec.ts::File Upload where type file not there Test": [
+    "p",
+    12159
+   ],
+   "chromium::src/tests/frames.spec.ts::Frames Test": [
+    "p",
+    11972
+   ],
+   "chromium::src/tests/homepage.spec.ts::Home Page Title Test": [
+    "p",
+    14734
+   ],
+   "chromium::src/tests/homepage.spec.ts::Logout Link Exist Test": [
+    "p",
+    14528
+   ],
+   "chromium::src/tests/homepage.spec.ts::Homepage headings Test": [
+    "p",
+    13935
+   ],
+   "chromium::src/tests/homepagefix.spec.ts::@sanity Home Page Title Test": [
+    "p",
+    6033
+   ],
+   "chromium::src/tests/homepagefix.spec.ts::Logout Link Exist Test": [
+    "p",
+    7929
+   ],
+   "chromium::src/tests/homepagefix.spec.ts::@sanity Homepage headings Test": [
+    "p",
+    6314
+   ],
+   "chromium::src/tests/intercept.spec.ts::intercept and log requests": [
+    "p",
+    4749
+   ],
+   "chromium::src/tests/intercept.spec.ts::Intercept Mock data": [
+    "s",
+    0
+   ],
+   "chromium::src/tests/loginpage.spec.ts::Login Page Title Test": [
+    "p",
+    6277
+   ],
+   "chromium::src/tests/loginpage.spec.ts::Forgot password link exist test": [
+    "p",
+    5115
+   ],
+   "chromium::src/tests/loginpage.spec.ts::User is able to login with valid credentials Test": [
+    "p",
+    6256
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Login Page Title Test": [
+    "p",
+    4372
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Forgot password link exist test": [
+    "p",
+    4946
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::@sanity User is able to login with valid credentials Test": [
+    "p",
+    6165
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Login with wrong credentials with data driven approach": [
+    "p",
+    8722
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login Test with -  invalid@gmail.com - Test1234": [
+    "p",
+    7134
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login Test with -   - Test1234": [
+    "p",
+    6791
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login Test with -  nityaranjan190592@gmail.com - Test1234": [
+    "p",
+    7320
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login Test from Excel data -  invalid@gmail.com - test1234": [
+    "p",
+    6514
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login Test from Excel data -   - test1234": [
+    "p",
+    6131
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login Test from Excel data -  invalid@gmail.com - ": [
+    "p",
+    5235
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login :  invalid@gmail.com - Test1234": [
+    "p",
+    5732
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login :   - Test1234": [
+    "p",
+    5588
+   ],
+   "chromium::src/tests/loginpagefix.spec.ts::Invalid Login :  invalid@gmail.com - ": [
+    "p",
+    6159
+   ],
+   "chromium::src/tests/mousekeyboard.spec.ts::Drag & Drop Test": [
+    "p",
+    9671
+   ],
+   "chromium::src/tests/mousekeyboard.spec.ts::Keyboard Press Test": [
+    "p",
+    6354
+   ],
+   "chromium::src/tests/mousekeyboard.spec.ts::Test Keyboard Tab Sequence": [
+    "p",
+    6022
+   ],
+   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Testing › two Window Handle Test": [
+    "p",
+    28316
+   ],
+   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Testing › Multiple Windows Test": [
+    "p",
+    28620
+   ],
+   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Testing › Switch to Child Window By Its Title and Extract Text": [
+    "f",
+    30191
+   ],
+   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Testing › multiple window test Practice": [
+    "p",
+    28466
+   ],
+   "chromium::src/tests/multiUserTest.spec.ts::Test Multi User Test": [
+    "p",
+    5063
+   ],
+   "chromium::src/tests/practice.spec.ts::input value test": [
+    "p",
+    6216
+   ],
+   "chromium::src/tests/practice.spec.ts::print all links text an href": [
+    "p",
+    6494
+   ],
+   "chromium::src/tests/practice.spec.ts::Print the links and if one text matches then break the loop": [
+    "p",
+    12514
+   ],
+   "chromium::src/tests/practice.spec.ts::Multi Select Dropdown": [
+    "p",
+    7408
+   ],
+   "chromium::src/tests/practice.spec.ts::Fill Form": [
+    "p",
+    14234
+   ],
+   "chromium::src/tests/productInfoPage.spec.ts::Verify Logo Should be Visible": [
+    "p",
+    7272
+   ],
+   "chromium::src/tests/productInfoPage.spec.ts::Verify Product Images count test": [
+    "p",
+    9085
+   ],
+   "chromium::src/tests/productInfoPage.spec.ts::Verify product info": [
+    "p",
+    7370
+   ],
+   "chromium::src/tests/search.spec.ts::Verify Search results count of - macbook  MacBook Pro": [
+    "p",
+    7894
+   ],
+   "chromium::src/tests/search.spec.ts::Verify Search results count of - macbook  MacBook Air": [
+    "p",
+    7846
+   ],
+   "chromium::src/tests/search.spec.ts::Verify Search results count of - imac  iMac": [
+    "p",
+    7401
+   ],
+   "chromium::src/tests/search.spec.ts::@sanity Verify User Is Able To Land On Product Page of  - MacBook Pro": [
+    "p",
+    8886
+   ],
+   "chromium::src/tests/search.spec.ts::@sanity Verify User Is Able To Land On Product Page of  - MacBook Air": [
+    "p",
+    10669
+   ],
+   "chromium::src/tests/search.spec.ts::@sanity Verify User Is Able To Land On Product Page of  - iMac": [
+    "p",
+    11954
+   ],
+   "chromium::src/tests/sudoclass.spec.ts::sudo class test": [
+    "p",
+    7107
+   ],
+   "chromium::src/tests/svg.spec.ts::svg test": [
+    "p",
+    12507
+   ],
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    26112
+   ],
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "p",
+    24780
+   ]
+  }
+ },
+ {
+  "time": 1796619945215,
+  "duration": 36285.731,
+  "passed": 1,
+  "failed": 2,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::src/tests/actions.spec.ts::Level 4 click Test": [
+    "f",
+    30495
+   ],
+   "chromium::src/tests/filedownload.spec.ts::file download test": [
+    "f",
+    30423
+   ],
+   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Testing › Switch to Child Window By Its Title and Extract Text": [
+    "p",
+    23821
+   ]
+  }
+ },
+ {
+  "time": 1796620185400,
+  "duration": 35151.181,
+  "passed": 1,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 2,
+  "tests": {
+   "chromium::src/tests/actions.spec.ts::Level 4 click Test": [
+    "f",
+    30462
+   ],
+   "chromium::src/tests/filedownload.spec.ts::file download test": [
+    "p",
+    9104
    ]
   }
  }

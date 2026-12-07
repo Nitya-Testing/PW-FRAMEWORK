@@ -6,7 +6,7 @@ test("file download test", async({page})=>{
     await page.goto("https://practice.expandtesting.com/download");
     let [download] = await Promise.all([
         page.waitForEvent('download'),
-        page.getByTestId("1796373660996_DNDAgentFile.txt").click()
+        page .locator("div[class='d-flex mb-2'] a").first().click()
     ])
     expect(await download.failure()).toBeNull();
     let filePath = './downloads/'+download.suggestedFilename();
