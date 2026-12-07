@@ -1,459 +1,459 @@
 [
  {
-  "time": 1795848418168,
-  "duration": 10537.185,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
-    "p",
-    8216
-   ]
-  }
- },
- {
-  "time": 1795848652117,
-  "duration": 4260.660999999999,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
-    "p",
-    2173
-   ]
-  }
- },
- {
-  "time": 1795848694517,
-  "duration": 10004.037,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
-    "p",
-    7991
-   ]
-  }
- },
- {
-  "time": 1795848821452,
-  "duration": 10645.033,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/inputValue.spec.ts::Print the links and if one text matches then break the loop": [
-    "p",
-    8347
-   ]
-  }
- },
- {
-  "time": 1795960663397,
-  "duration": 5401.561,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/practice.spec.ts::Multi Select Dropdown": [
-    "f",
-    3222
-   ]
-  }
- },
- {
-  "time": 1795960730958,
-  "duration": 8153769.063,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/practice.spec.ts::Multi Select Dropdown": [
-    "p",
-    8155714
-   ]
-  }
- },
- {
-  "time": 1795968897400,
-  "duration": 7401.263,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/practice.spec.ts::Fill Form": [
-    "p",
-    5185
-   ]
-  }
- },
- {
-  "time": 1795968931102,
-  "duration": 58926.17,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/practice.spec.ts::Fill Form": [
-    "p",
-    80155
-   ]
-  }
- },
- {
-  "time": 1796017728624,
-  "duration": 17886.188000000002,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/frames.spec.ts::Frames Test": [
-    "p",
-    14836
-   ]
-  }
- },
- {
-  "time": 1796017816001,
-  "duration": 18457.248,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/frames.spec.ts::Frames Test": [
-    "p",
-    15481
-   ]
-  }
- },
- {
-  "time": 1796017876403,
-  "duration": 10843.047,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/frames.spec.ts::Frames Test": [
-    "p",
-    7978
-   ]
-  }
- },
- {
-  "time": 1796018855272,
-  "duration": 11566.666,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/frames.spec.ts::Frames Test": [
-    "p",
-    8652
-   ]
-  }
- },
- {
-  "time": 1796190046906,
-  "duration": 38819.27,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "f",
-    30239
-   ]
-  }
- },
- {
-  "time": 1796190114131,
-  "duration": 33652.433,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "f",
-    30793
-   ]
-  }
- },
- {
-  "time": 1796190506152,
-  "duration": 32725.339,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "f",
-    30275
-   ]
-  }
- },
- {
-  "time": 1796190589454,
-  "duration": 32899.655,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "f",
-    30232
-   ]
-  }
- },
- {
-  "time": 1796190636920,
-  "duration": 17062.987,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "f",
-    11516
-   ]
-  }
- },
- {
-  "time": 1796194569986,
-  "duration": 24347.448,
-  "passed": 0,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 1,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "s",
-    23282
-   ]
-  }
- },
- {
-  "time": 1796194608415,
-  "duration": 30630,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "f",
-    29342
-   ]
-  }
- },
- {
-  "time": 1796194994174,
-  "duration": 4749.659000000001,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "p",
-    3676
-   ]
-  }
- },
- {
-  "time": 1796195008777,
-  "duration": 5002.813,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/svg.spec.ts::svg test": [
-    "p",
-    3654
-   ]
-  }
- },
- {
-  "time": 1796199064087,
-  "duration": 4183.86,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/sudoclass.spec.ts::sudo class test": [
-    "p",
-    1998
-   ]
-  }
- },
- {
-  "time": 1796221450883,
-  "duration": 10530.675000000001,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Handle Test": [
-    "p",
-    8061
-   ]
-  }
- },
- {
-  "time": 1796224604157,
-  "duration": 32617.320000000003,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Windows Handle Test": [
-    "f",
-    30081
-   ]
-  }
- },
- {
-  "time": 1796224683111,
-  "duration": 11146.389,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Windows Handle Test": [
-    "f",
-    8228
-   ]
-  }
- },
- {
-  "time": 1796224889299,
-  "duration": 33386.416,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Windows Handle Test": [
-    "f",
-    30333
-   ]
-  }
- },
- {
-  "time": 1796225053989,
-  "duration": 17146.319,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Windows Handle Test": [
-    "p",
-    14766
-   ]
-  }
- },
- {
-  "time": 1796225692133,
-  "duration": 19362.076999999997,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Windows Handle Test": [
-    "p",
-    16995
-   ]
-  }
- },
- {
-  "time": 1796228878157,
-  "duration": 16333.588999999998,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Windows Test": [
-    "p",
-    14505
-   ]
-  }
- },
- {
-  "time": 1796229191366,
-  "duration": 26215.847,
+  "time": 1796473822556,
+  "duration": 9599.813,
   "passed": 3,
   "failed": 0,
   "flaky": 0,
   "skipped": 0,
   "total": 3,
   "tests": {
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Testing › two Window Handle Test": [
+   "chromium::src/tests/mousekeyboard.spec.ts::Drag & Drop Test": [
     "p",
-    12878
+    5937
    ],
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Testing › Multiple Windows Test": [
+   "chromium::src/tests/mousekeyboard.spec.ts::Keyboard Press Test": [
     "p",
-    22702
+    2636
    ],
-   "chromium::src/tests/multiplewindowhandle.spec.ts::Multiple Window Testing › Switch to Child Window By Its Title and Extract Text": [
+   "chromium::src/tests/mousekeyboard.spec.ts::Test Keyboard Tab Sequence": [
     "p",
-    21352
+    2560
+   ]
+  }
+ },
+ {
+  "time": 1796479370470,
+  "duration": 3832.878,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "f",
+    1422
+   ]
+  }
+ },
+ {
+  "time": 1796479490950,
+  "duration": 25700.646999999997,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    24764
+   ]
+  }
+ },
+ {
+  "time": 1796479532913,
+  "duration": 9561.678,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    8537
+   ]
+  }
+ },
+ {
+  "time": 1796479596982,
+  "duration": 9744.947,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    7557
+   ]
+  }
+ },
+ {
+  "time": 1796479626199,
+  "duration": 32245.366,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "f",
+    30337
+   ]
+  }
+ },
+ {
+  "time": 1796479904265,
+  "duration": 32837.245,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "f",
+    30822
+   ]
+  }
+ },
+ {
+  "time": 1796480054966,
+  "duration": 4189.411,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    2067
+   ]
+  }
+ },
+ {
+  "time": 1796480152607,
+  "duration": 3375.807,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    1413
+   ]
+  }
+ },
+ {
+  "time": 1796480196034,
+  "duration": 27529.282,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "s",
+    32796
+   ]
+  }
+ },
+ {
+  "time": 1796480230164,
+  "duration": 9145.121000000001,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    8004
+   ]
+  }
+ },
+ {
+  "time": 1796480255645,
+  "duration": 9526.669,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    9136
+   ]
+  }
+ },
+ {
+  "time": 1796480294040,
+  "duration": 6904.601,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    5656
+   ]
+  }
+ },
+ {
+  "time": 1796480552295,
+  "duration": 137908.106,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "s",
+    137510
+   ]
+  }
+ },
+ {
+  "time": 1796480697986,
+  "duration": 8420.539999999999,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    8122
+   ]
+  }
+ },
+ {
+  "time": 1796480810919,
+  "duration": 3526.213,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "f",
+    1616
+   ]
+  }
+ },
+ {
+  "time": 1796480978686,
+  "duration": 32935.435000000005,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    52702
+   ]
+  }
+ },
+ {
+  "time": 1796481117879,
+  "duration": 27585.887,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    47380
+   ]
+  }
+ },
+ {
+  "time": 1796481174261,
+  "duration": 31449.951,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Click the user checkbox if aviliable Test": [
+    "p",
+    51471
+   ]
+  }
+ },
+ {
+  "time": 1796482300829,
+  "duration": 3838.142,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "p",
+    1573
+   ]
+  }
+ },
+ {
+  "time": 1796482320243,
+  "duration": 7385.094,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "p",
+    7455
+   ]
+  }
+ },
+ {
+  "time": 1796482374965,
+  "duration": 8750.687,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "p",
+    7959
+   ]
+  }
+ },
+ {
+  "time": 1796482423426,
+  "duration": 13985.059,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "p",
+    13079
+   ]
+  }
+ },
+ {
+  "time": 1796482545497,
+  "duration": 6630.621,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "p",
+    5290
+   ]
+  }
+ },
+ {
+  "time": 1796482641279,
+  "duration": 27219.739,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "p",
+    45473
+   ]
+  }
+ },
+ {
+  "time": 1796483750875,
+  "duration": 32362.014,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "f",
+    30264
+   ]
+  }
+ },
+ {
+  "time": 1796483845635,
+  "duration": 34608.536,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "f",
+    32272
+   ]
+  }
+ },
+ {
+  "time": 1796483957205,
+  "duration": 32223.86,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "f",
+    30335
+   ]
+  }
+ },
+ {
+  "time": 1796484161207,
+  "duration": 32558.625,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "f",
+    30662
+   ]
+  }
+ },
+ {
+  "time": 1796484372506,
+  "duration": 28814.842,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::src/tests/webtablehandle.spec.ts::Select multiple values if there test": [
+    "p",
+    48172
    ]
   }
  }
